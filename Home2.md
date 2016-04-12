@@ -1,0 +1,3 @@
+This is the offical demo install of the [Evennia](http://www.evennia.com) MU* development codebase/server. It features a solo adventure/quest to show off some possibilities as well as a sandbox for experimenting. Everyone has builder privileges to be able to explore what goes on behind the scenes.
+You can also chat directly with developers on Evennia's central IRC channel from inside the game!
+Note that the demo can reset at any time, at which point you need to register anew.
